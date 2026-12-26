@@ -4,7 +4,7 @@ A UI/UX design project for buying and selling pre-owned fashion in a simple, tru
 
 ![Rewear Screens](IMG-20261226-WA7488.jpg)
 
-## User Persona
+## User Personal
 Priya Sharma, 22, College Student, Bengaluru.
 Goal: Buy branded clothes at low price and sell unused clothes.
 Pain Points: Worried about size, quality and trusting sellers.
